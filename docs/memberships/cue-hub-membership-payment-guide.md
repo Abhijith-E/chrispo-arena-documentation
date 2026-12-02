@@ -12,6 +12,8 @@
 
 [← Documentation Home](../../README.md) · [Overview](#overview) · [Prerequisites](#before-you-begin) · [Step-by-Step Walkthrough](#step-by-step-walkthrough) · [End-to-End Workflow](#end-to-end-user-and-payment-workflow) · [System Architecture](#system-and-payment-architecture) · [Renewals & Receipts](#after-payment-receipts-history-and-renewals) · [Troubleshooting](#troubleshooting-and-faq)
 
+> **Offline / Printable User Guide (Steps 1-7):** Download as **[Word (.docx)](../../exports/word/cue-hub-membership-payment-guide.docx)** or **[PDF (.pdf)](../../exports/pdf/cue-hub-membership-payment-guide.pdf)**
+
 </div>
 
 ---

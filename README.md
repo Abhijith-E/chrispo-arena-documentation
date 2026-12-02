@@ -22,19 +22,19 @@ This repository (`chrispo-arena-documentation`) contains beginner-friendly, visu
 
 ## Documentation Modules
 
-| # | Module | Audience | Status | Document |
-| :---: | :--- | :--- | :---: | :--- |
-| **01** | **Cue Hub (Snooker Club) - Membership & Online Payment Guide** | Students, Faculty, Staff, Reviewers | ✅ Published | **[Cue Hub Membership & Payment Guide](./docs/memberships/cue-hub-membership-payment-guide.md)** |
-| **02** | Gym Membership & Plan Selection Guide | Students, Staff | 🗓️ Planned | *Coming soon (`docs/memberships/`)* |
-| **03** | Complimentary Court Booking Guide (Badminton, Squash, Table Tennis) | Students, Staff | 🗓️ Planned | *Coming soon (`docs/bookings/`)* |
-| **04** | Tournament Registration, Draws & Live Scoring | Players, Operators, Spectators | 🗓️ Planned | *Coming soon (`docs/tournaments/`)* |
-| **05** | Admin, Staff, Accounts & Director Portals | Arena Governance | 🗓️ Planned | *Coming soon (`docs/operations/`)* |
+| # | Module | Audience | Status | Document | Downloads (Steps 1-7) |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| **01** | **Cue Hub (Snooker Club) - Membership & Online Payment Guide** | Students, Faculty, Staff, Reviewers | ✅ Published | **[Cue Hub Guide (Markdown)](./docs/memberships/cue-hub-membership-payment-guide.md)** | [Word (.docx)](./exports/word/cue-hub-membership-payment-guide.docx) · [PDF (.pdf)](./exports/pdf/cue-hub-membership-payment-guide.pdf) |
+| **02** | Gym Membership & Plan Selection Guide | Students, Staff | 🗓️ Planned | *Coming soon (`docs/memberships/`)* | - |
+| **03** | Complimentary Court Booking Guide (Badminton, Squash, Table Tennis) | Students, Staff | 🗓️ Planned | *Coming soon (`docs/bookings/`)* | - |
+| **04** | Tournament Registration, Draws & Live Scoring | Players, Operators, Spectators | 🗓️ Planned | *Coming soon (`docs/tournaments/`)* | - |
+| **05** | Admin, Staff, Accounts & Director Portals | Arena Governance | 🗓️ Planned | *Coming soon (`docs/operations/`)* | - |
 
 ---
 
 ## Repository Structure
 
-All documentation modules and visual assets follow a clean, modular layout so guides and screenshots scale cleanly across future releases:
+All documentation modules, visual assets, and printable/offline exports follow a clean, modular layout so guides scale cleanly across future releases:
 
 ```text
 chrispo-arena-documentation/
@@ -51,9 +51,14 @@ chrispo-arena-documentation/
 │           ├── step-05-2-preferences-declaration.png
 │           ├── step-06-payment-confirmation.png
 │           └── step-07-razorpay-checkout.png
-└── docs/
-    └── memberships/
-        └── cue-hub-membership-payment-guide.md        # Module 01: End-to-end user & payment guide
+├── docs/
+│   └── memberships/
+│       └── cue-hub-membership-payment-guide.md        # Module 01: Full guide (user + technical)
+└── exports/
+    ├── pdf/
+    │   └── cue-hub-membership-payment-guide.pdf       # Printable user walkthrough (through Step 7)
+    └── word/
+        └── cue-hub-membership-payment-guide.docx      # Editable Word walkthrough (through Step 7)
 ```
 
 ---
