@@ -5,12 +5,12 @@
 **Official User & Technical Reference · CHRISPO Arena Platform**  
 *Department of Physical Education & Sports · CHRIST (Deemed to be University), Central Campus, Bengaluru*
 
-[![Platform](https://img.shields.io/badge/Platform-CHRISPO%20Arena-0B1C33?style=for-the-badge)](./README.md)
+[![Platform](https://img.shields.io/badge/Platform-CHRISPO%20Arena-0B1C33?style=for-the-badge)](../../README.md)
 [![Facility](https://img.shields.io/badge/Club-Cue%20Hub%20Snooker-f59e0b?style=for-the-badge)](#overview)
 [![Payments](https://img.shields.io/badge/Gateway-Razorpay%20Checkout-3395FF?style=for-the-badge)](#step-7--complete-payment-via-razorpay-and-receive-your-receipt)
 [![Fee](https://img.shields.io/badge/Monthly%20Fee-%E2%82%B9250%20%2F%20month-10b981?style=for-the-badge)](#plan-summary--benefits)
 
-[Overview](#overview) · [Prerequisites](#before-you-begin) · [Step-by-Step Walkthrough](#step-by-step-walkthrough) · [End-to-End Workflow](#end-to-end-user--payment-workflow) · [System Architecture](#system--payment-architecture) · [Renewals & Receipts](#after-payment-receipts-history--renewals) · [Troubleshooting](#troubleshooting--faq)
+[← Documentation Home](../../README.md) · [Overview](#overview) · [Prerequisites](#before-you-begin) · [Step-by-Step Walkthrough](#step-by-step-walkthrough) · [End-to-End Workflow](#end-to-end-user--payment-workflow) · [System Architecture](#system--payment-architecture) · [Renewals & Receipts](#after-payment-receipts-history--renewals) · [Troubleshooting](#troubleshooting--faq)
 
 </div>
 
@@ -75,7 +75,7 @@ Follow these **8 visual steps** from the CHRISPO Arena home page all the way to 
 2. Look at the top navigation bar across the header (`Home`, `Facilities`, `Live`, `Tournaments`, `Booking`, `About`, **`Membership`**).
 3. Click the blue **`Membership`** button on the right side of the navigation bar.
 
-![Step 1: CHRISPO Arena Home Page with the Membership button highlighted in the top navigation bar](./1.png)
+![Step 1: CHRISPO Arena Home Page with the Membership button highlighted in the top navigation bar](../../assets/images/cue-hub/step-01-home-navigation.png)
 
 > [!TIP]
 > You can access the **`Membership`** button from any page on the website using the floating navigation bar at the top.
@@ -91,7 +91,7 @@ Clicking **Membership** takes you to `/membership`, where CHRISPO Arena presents
 
 Click anywhere on the **Cue Hub** card (or its **`→`** arrow button) on the left to open the Cue Hub registration and payment flow.
 
-![Step 2: Membership selection page showing Cue Hub Snooker Club Membership and Gym Membership](./2.png)
+![Step 2: Membership selection page showing Cue Hub Snooker Club Membership and Gym Membership](../../assets/images/cue-hub/step-02-membership-directory.png)
 
 ---
 
@@ -107,7 +107,7 @@ To begin **Step 1 (Verify email)**:
 1. Enter your official university email address (for example, `yourname@christuniversity.in`) into the **University email** field.
 2. Click the gold **`→ Send code`** button.
 
-![Step 3: Cue Hub sign-in page prompting for an official university email address](./3.png)
+![Step 3: Cue Hub sign-in page prompting for an official university email address](../../assets/images/cue-hub/step-03-email-signin.png)
 
 > [!NOTE]
 > **No Password Required:** CHRISPO Arena uses passwordless email verification. Your email is checked against the university's `@christuniversity.in` domain rules and existing university records before a code is dispatched.
@@ -123,7 +123,7 @@ Within a few seconds, an official security email titled **`XXXXXX is your Chrisp
 3. Type the 6-digit code into the **Verification code** box (`000000`).
 4. Click **`Verify and continue`**.
 
-![Step 4: OTP verification screen with 6-digit code input, 60-second resend timer, and email change link](./4.png)
+![Step 4: OTP verification screen with 6-digit code input, 60-second resend timer, and email change link](../../assets/images/cue-hub/step-04-otp-verification.png)
 
 #### Helpful Controls on This Screen
 
@@ -149,7 +149,7 @@ Review and complete your personal and academic details:
 | **Mobile number** | Your active 10-digit mobile number | Locked if already on university records |
 | **University email** | Your OTP-verified `@christuniversity.in` email | Read-only (verified) |
 
-![Step 5.1: Registration details form showing Name, Register number, Department, Year, Mobile number, and verified University email](./5.1.png)
+![Step 5.1: Registration details form showing Name, Register number, Department, Year, Mobile number, and verified University email](../../assets/images/cue-hub/step-05-1-registration-details.png)
 
 > [!NOTE]
 > If your **Register number** or **Mobile number** is pre-filled from university records and locked, contact the CHRISPO Arena office (`sports.arena@christuniversity.in`) if a correction is needed.
@@ -172,7 +172,7 @@ Scroll down on the same **Your details** card to finish the Cue Hub-specific sec
    - **Cancellation & Refund Policy** (`/refund`)
 5. Click the gold **`→ Continue to payment`** button.
 
-![Step 5.2: Cue Hub preferences, Declaration rules, policy agreement checkbox, and Continue to payment button](./5.2.png)
+![Step 5.2: Cue Hub preferences, Declaration rules, policy agreement checkbox, and Continue to payment button](../../assets/images/cue-hub/step-05-2-preferences-declaration.png)
 
 > [!IMPORTANT]
 > The **`→ Continue to payment`** button remains disabled until all required fields are completed and the Declaration & Policies checkbox is ticked. On the server, your agreement timestamp is recorded before any payment order can be created.
@@ -187,7 +187,7 @@ The wizard now moves to **Step 3 (`Payment`)**. Your profile has been securely s
 2. Need to fix a typo in your Name, Department, Year, or Snooker level? Scroll slightly to the **`Your details`** card below and click **`Edit`** before paying.
 3. Read the final policy reminder and click the gold **`Pay ₹250`** button to launch the secure payment gateway.
 
-![Step 6: Payment confirmation screen with ₹250 amount summary, policy reminder, Pay ₹250 button, and editable details summary](./6.png)
+![Step 6: Payment confirmation screen with ₹250 amount summary, policy reminder, Pay ₹250 button, and editable details summary](../../assets/images/cue-hub/step-06-payment-confirmation.png)
 
 ---
 
@@ -203,7 +203,7 @@ Pressing **`Pay ₹250`** opens the **Razorpay Checkout** overlay directly on to
    - **On-Screen Confirmation & Web Receipt:** A green banner appears (`Payment received. Your membership is active.`) with a **`View Receipt`** button and an entry under **Payment history**. Clicking it opens your official printable/PDF-ready university receipt (`/membership/receipt/CH-XXXXXXXXXX`) featuring a **verification QR code**.
    - **Official Email Receipt:** A formatted receipt email is automatically dispatched to your verified `@christuniversity.in` inbox containing your Receipt Number (`CH-…`), Razorpay Payment ID, Membership Validity Dates, Amount Paid, and a direct **`View / Download Official Receipt (PDF)`** button.
 
-![Step 7: Razorpay Checkout gateway interface showing CHRISPO Arena ₹250 price summary and payment options](./7.png)
+![Step 7: Razorpay Checkout gateway interface showing CHRISPO Arena ₹250 price summary and payment options](../../assets/images/cue-hub/step-07-razorpay-checkout.png)
 
 > [!TIP]
 > **What if my browser closes or internet drops right after paying?**  
