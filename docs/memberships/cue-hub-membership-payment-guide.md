@@ -1,16 +1,16 @@
 <div align="center">
 
-# Cue Hub (Snooker Club) — Membership & Online Payment Guide
+# Cue Hub (Snooker Club) - Membership & Online Payment Guide
 
 **Official User & Technical Reference · CHRISPO Arena Platform**  
 *Department of Physical Education & Sports · CHRIST (Deemed to be University), Central Campus, Bengaluru*
 
 [![Platform](https://img.shields.io/badge/Platform-CHRISPO%20Arena-0B1C33?style=for-the-badge)](../../README.md)
 [![Facility](https://img.shields.io/badge/Club-Cue%20Hub%20Snooker-f59e0b?style=for-the-badge)](#overview)
-[![Payments](https://img.shields.io/badge/Gateway-Razorpay%20Checkout-3395FF?style=for-the-badge)](#step-7--complete-payment-via-razorpay-and-receive-your-receipt)
-[![Fee](https://img.shields.io/badge/Monthly%20Fee-%E2%82%B9250%20%2F%20month-10b981?style=for-the-badge)](#plan-summary--benefits)
+[![Payments](https://img.shields.io/badge/Gateway-Razorpay%20Checkout-3395FF?style=for-the-badge)](#step-7-complete-payment-via-razorpay-and-receive-your-receipt)
+[![Fee](https://img.shields.io/badge/Monthly%20Fee-%E2%82%B9250%20%2F%20month-10b981?style=for-the-badge)](#plan-summary-and-benefits)
 
-[← Documentation Home](../../README.md) · [Overview](#overview) · [Prerequisites](#before-you-begin) · [Step-by-Step Walkthrough](#step-by-step-walkthrough) · [End-to-End Workflow](#end-to-end-user--payment-workflow) · [System Architecture](#system--payment-architecture) · [Renewals & Receipts](#after-payment-receipts-history--renewals) · [Troubleshooting](#troubleshooting--faq)
+[← Documentation Home](../../README.md) · [Overview](#overview) · [Prerequisites](#before-you-begin) · [Step-by-Step Walkthrough](#step-by-step-walkthrough) · [End-to-End Workflow](#end-to-end-user-and-payment-workflow) · [System Architecture](#system-and-payment-architecture) · [Renewals & Receipts](#after-payment-receipts-history-and-renewals) · [Troubleshooting](#troubleshooting-and-faq)
 
 </div>
 
@@ -20,9 +20,9 @@
 
 **Cue Hub** is the official snooker club inside **CHRISPO Arena** (located on Levels 8 & 9 of the R&D Block, CHRIST (Deemed to be University), Central Campus, Bengaluru). Unlike regular court bookings (Badminton, Squash, and Table Tennis, which are 100% free for university members), Cue Hub operates on a dedicated **monthly paid membership** managed end-to-end through the CHRISPO Arena web platform.
 
-This guide is written so that **anyone—even a complete first-time user with zero technical background**—can successfully register and pay for a Cue Hub membership in under 3 minutes, while also providing **production-grade workflow charts and technical architecture** for developers, university administrators, and auditors.
+This guide is written so that **anyone (even a first-time user with no technical background)** can successfully register and pay for a Cue Hub membership in under 3 minutes, while also providing **production-grade workflow charts and technical architecture** for developers, university administrators, and auditors.
 
-### Plan Summary & Benefits
+### Plan Summary and Benefits
 
 | Attribute | Details |
 | :--- | :--- |
@@ -40,10 +40,10 @@ This guide is written so that **anyone—even a complete first-time user with ze
 
 Make sure you have the following ready before starting:
 
-1. **Official University Email Address** — You must use an email ending in `@christuniversity.in` (or an approved departmental subdomain such as `@*.christuniversity.in`). Personal Gmail/Outlook/Yahoo addresses are not accepted.
-2. **Access to Your University Inbox** — A 6-digit verification code (valid for **10 minutes**) will be emailed to you.
-3. **University Registration Details** — Your full name, Register Number / Employee ID, Department, Year of Study (or Staff / Research Scholar status), and active 10-digit mobile number. *(If you are already in the university roster, most of these fields are pre-filled automatically.)*
-4. **Payment Method** — Any UPI app, Debit/Credit Card, Netbanking account, or supported digital wallet for the **₹250** membership fee.
+1. **Official University Email Address:** You must use an email ending in `@christuniversity.in` (or an approved departmental subdomain such as `@*.christuniversity.in`). Personal Gmail/Outlook/Yahoo addresses are not accepted.
+2. **Access to Your University Inbox:** A 6-digit verification code (valid for **10 minutes**) will be emailed to you.
+3. **University Registration Details:** Your full name, Register Number / Employee ID, Department, Year of Study (or Staff / Research Scholar status), and active 10-digit mobile number. *(If you are already in the university roster, most of these fields are pre-filled automatically.)*
+4. **Payment Method:** Any UPI app, Debit/Credit Card, Netbanking account, or supported digital wallet for the **₹250** membership fee.
 
 > [!IMPORTANT]
 > **Non-Refundable & Non-Transferable Policy:** Cue Hub membership fees are strictly non-refundable and non-transferable once paid. Memberships are personal to the registered university ID holder.
@@ -69,7 +69,7 @@ Follow these **8 visual steps** from the CHRISPO Arena home page all the way to 
 
 ---
 
-### Step 1 — Open the Membership Portal from the Home Page
+### Step 1: Open the Membership Portal from the Home Page
 
 1. Open the official **CHRISPO Arena** website in your browser.
 2. Look at the top navigation bar across the header (`Home`, `Facilities`, `Live`, `Tournaments`, `Booking`, `About`, **`Membership`**).
@@ -82,12 +82,12 @@ Follow these **8 visual steps** from the CHRISPO Arena home page all the way to 
 
 ---
 
-### Step 2 — Choose "Cue Hub" on the Membership Page
+### Step 2: Choose "Cue Hub" on the Membership Page
 
 Clicking **Membership** takes you to `/membership`, where CHRISPO Arena presents its two exclusive university memberships side by side:
 
-- **Cue Hub** (*Snooker Club Membership*) — **₹250 / month**
-- **Gym** (*Fitness Centre Membership*) — *Starts from ₹1,000 / month*
+- **Cue Hub** (*Snooker Club Membership*): **₹250 / month**
+- **Gym** (*Fitness Centre Membership*): *Starts from ₹1,000 / month*
 
 Click anywhere on the **Cue Hub** card (or its **`→`** arrow button) on the left to open the Cue Hub registration and payment flow.
 
@@ -95,7 +95,7 @@ Click anywhere on the **Cue Hub** card (or its **`→`** arrow button) on the le
 
 ---
 
-### Step 3 — Sign In with Your University Email Address
+### Step 3: Sign In with Your University Email Address
 
 You are now on `/membership/cue-hub`. Notice the clean two-column layout:
 
@@ -114,7 +114,7 @@ To begin **Step 1 (Verify email)**:
 
 ---
 
-### Step 4 — Enter the 6-Digit One-Time Passcode (OTP)
+### Step 4: Enter the 6-Digit One-Time Passcode (OTP)
 
 Within a few seconds, an official security email titled **`XXXXXX is your Chrispo Arena verification code`** arrives in your university inbox.
 
@@ -134,7 +134,7 @@ Within a few seconds, an official security email titled **`XXXXXX is your Chrisp
 
 ---
 
-### Step 5.1 — Fill & Verify Your Registration Details (Part 1)
+### Step 5.1: Fill & Verify Your Registration Details (Part 1)
 
 Once your OTP is verified, the progress bar advances to **Step 2 (`Your details`)** and shows a green confirmation pill (`Signed in as <your-email>`).
 
@@ -142,10 +142,10 @@ Review and complete your personal and academic details:
 
 | Field | What to Enter / Check | Editable? |
 | :--- | :--- | :--- |
-| **Name** | Your full name as per university records (2–80 characters) | Yes |
-| **Register number** | Your university Register Number / Staff ID (4–15 letters/digits) | Locked if already on university records |
+| **Name** | Your full name as per university records (2-80 characters) | Yes |
+| **Register number** | Your university Register Number / Staff ID (4-15 letters/digits) | Locked if already on university records |
 | **Department** | Select your department from the dropdown list | Yes |
-| **Year** | Choose `1st year`–`5th year`, or `Staff / Research scholar` | Yes |
+| **Year** | Choose `1st year` to `5th year`, or `Staff / Research scholar` | Yes |
 | **Mobile number** | Your active 10-digit mobile number | Locked if already on university records |
 | **University email** | Your OTP-verified `@christuniversity.in` email | Read-only (verified) |
 
@@ -156,14 +156,14 @@ Review and complete your personal and academic details:
 
 ---
 
-### Step 5.2 — Complete Club Preferences & Accept Policies (Part 2)
+### Step 5.2: Complete Club Preferences & Accept Policies (Part 2)
 
 Scroll down on the same **Your details** card to finish the Cue Hub-specific section:
 
 1. **Snooker Knowledge Rating:** Select the option that best matches your current experience:
-   - *Basic knowledge* — "I know the rules or I'm just starting out"
-   - *Intermediate* — "I play regularly and can build small breaks"
-   - *Advanced* — "I play competitively"
+   - **Basic knowledge:** "I know the rules or I'm just starting out"
+   - **Intermediate:** "I play regularly and can build small breaks"
+   - **Advanced:** "I play competitively"
 2. **Tournament Interest:** Answer *"Are you interested in participating in future tournaments and competitions?"* by selecting **`Yes`** or **`No`**.
 3. **Read the Declaration:** Carefully review all five declaration statements regarding accurate identity, equipment care, damage liability, non-refundable fees, and adherence to Arena rules.
 4. **Accept the Policies:** Tick the checkbox confirming that you have read and agree to the declaration along with the linked legal documents:
@@ -179,11 +179,11 @@ Scroll down on the same **Your details** card to finish the Cue Hub-specific sec
 
 ---
 
-### Step 6 — Review the Amount & Press the Payment Confirmation Button
+### Step 6: Review the Amount & Press the Payment Confirmation Button
 
 The wizard now moves to **Step 3 (`Payment`)**. Your profile has been securely saved to the database.
 
-1. Confirm the **Amount to pay** box displays **`Cue Hub Monthly membership, 1 month`** — **`₹250`**.
+1. Confirm the **Amount to pay** box displays **`Cue Hub Monthly membership, 1 month`** for **`₹250`**.
 2. Need to fix a typo in your Name, Department, Year, or Snooker level? Scroll slightly to the **`Your details`** card below and click **`Edit`** before paying.
 3. Read the final policy reminder and click the gold **`Pay ₹250`** button to launch the secure payment gateway.
 
@@ -191,7 +191,7 @@ The wizard now moves to **Step 3 (`Payment`)**. Your profile has been securely s
 
 ---
 
-### Step 7 — Complete Payment via Razorpay and Receive Your Receipt
+### Step 7: Complete Payment via Razorpay and Receive Your Receipt
 
 Pressing **`Pay ₹250`** opens the **Razorpay Checkout** overlay directly on top of the page.
 
@@ -211,7 +211,7 @@ Pressing **`Pay ₹250`** opens the **Razorpay Checkout** overlay directly on to
 
 ---
 
-## End-to-End User & Payment Workflow
+## End-to-End User and Payment Workflow
 
 The flowchart below summarizes the complete decision path from opening the website to receiving your active Cue Hub pass and receipt.
 
@@ -248,7 +248,7 @@ flowchart TD
 
 ---
 
-## System & Payment Architecture
+## System and Payment Architecture
 
 Behind the scenes, the Cue Hub payment system is engineered with **bank-grade idempotency, zero client-side price trust, and multi-channel verification** so no member is ever double-charged or left unactivated after paying.
 
@@ -265,7 +265,7 @@ sequenceDiagram
     participant RZP as Razorpay REST & Checkout
     participant WH as Webhook (/api/razorpay/webhook)
 
-    Note over Member,Mail: Phase 1 — Passwordless University Verification
+    Note over Member,Mail: Phase 1 - Passwordless University Verification
     Member->>UI: Enter university email & click Send code
     UI->>Auth: requestMemberCode({ email })
     Auth->>DB: Check IP & email rate limits + verify users row
@@ -276,12 +276,12 @@ sequenceDiagram
     Auth->>DB: Redeem OTP atomically (consumed_at)
     Auth-->>Member: Set httpOnly signed cookie (chrispo_member, 12h)
 
-    Note over Member,DB: Phase 2 — Profile, Preferences & Legal Consent
+    Note over Member,DB: Phase 2 - Profile, Preferences & Legal Consent
     Member->>UI: Fill details, level, tournament interest & tick Policies
     UI->>Auth: saveMemberDetails(...)
     Auth->>DB: Transaction: update users + upsert cue_hub_profiles (declaration_accepted_at)
 
-    Note over Member,WH: Phase 3 — Server-Priced Order & Triple-Verified Settlement
+    Note over Member,WH: Phase 3 - Server-Priced Order & Triple-Verified Settlement
     Member->>UI: Click "Pay ₹250"
     UI->>Auth: startMembershipPayment({ club: "cue-hub", planCode: "monthly" })
     Auth->>DB: Verify profile exists & check renewal window + open orders
@@ -294,7 +294,7 @@ sequenceDiagram
     UI->>Auth: confirmMembershipPayment(response)
     Auth->>Auth: Verify HMAC-SHA256 Checkout Signature
     Auth->>RZP: GET /v1/payments/:id (capture if authorized)
-    Auth->>DB: activateOrder() — advisory lock, mark paid, compute starts_on..ends_on
+    Auth->>DB: activateOrder() (advisory lock, mark paid, compute starts_on..ends_on)
     Auth->>DB: Insert audit_logs entry (membership.paid)
     Auth->>Mail: Send Official Receipt Email (afterResponse)
     Auth-->>UI: Return success → Render Active status + View Receipt button
@@ -302,7 +302,7 @@ sequenceDiagram
     par Asynchronous Webhook Backup
         RZP->>WH: POST payment.captured / order.paid (X-Razorpay-Signature)
         WH->>WH: Verify HMAC-SHA256 Webhook Signature
-        WH->>DB: activateOrder() — idempotent no-op if already activated
+        WH->>DB: activateOrder() (idempotent no-op if already activated)
     end
 ```
 
@@ -372,7 +372,7 @@ erDiagram
 
 ---
 
-## After Payment: Receipts, History & Renewals
+## After Payment: Receipts, History, and Renewals
 
 ### 1. Your Official Digital Receipt & Verification QR Code
 
@@ -399,7 +399,7 @@ erDiagram
 
 ---
 
-## Troubleshooting & FAQ
+## Troubleshooting and FAQ
 
 <details>
 <summary><strong>1. I entered my email and got "This email isn't in the university records."</strong></summary>
@@ -430,7 +430,7 @@ erDiagram
 <summary><strong>4. Money was debited from my bank/UPI, but the browser closed or timed out before showing "Active".</strong></summary>
 
 - **Do not make a second payment.**
-- Wait 1–2 minutes and refresh `/membership/cue-hub` (signing back in with OTP if needed).
+- Wait 1-2 minutes and refresh `/membership/cue-hub` (signing back in with OTP if needed).
 - The platform automatically reconciles open Razorpay orders on page load and also listens to Razorpay's signed `payment.captured` webhook. Once settled, your status flips to **Active** and your receipt email is sent automatically.
 
 </details>

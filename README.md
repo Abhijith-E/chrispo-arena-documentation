@@ -1,6 +1,6 @@
 <div align="center">
 
-# CHRISPO Arena — Official Platform Documentation
+# CHRISPO Arena - Official Platform Documentation
 
 **Complete User, Operational & Architectural Documentation for CHRISPO Arena**  
 *Indoor Sports Complex · CHRIST (Deemed to be University), Central Campus, Bengaluru*
@@ -24,7 +24,7 @@ This repository (`chrispo-arena-documentation`) contains beginner-friendly, visu
 
 | # | Module | Audience | Status | Document |
 | :---: | :--- | :--- | :---: | :--- |
-| **01** | **Cue Hub (Snooker Club) — Membership & Online Payment Guide** | Students, Faculty, Staff, Reviewers | ✅ Published | **[Cue Hub Membership & Payment Guide](./docs/memberships/cue-hub-membership-payment-guide.md)** |
+| **01** | **Cue Hub (Snooker Club) - Membership & Online Payment Guide** | Students, Faculty, Staff, Reviewers | ✅ Published | **[Cue Hub Membership & Payment Guide](./docs/memberships/cue-hub-membership-payment-guide.md)** |
 | **02** | Gym Membership & Plan Selection Guide | Students, Staff | 🗓️ Planned | *Coming soon (`docs/memberships/`)* |
 | **03** | Complimentary Court Booking Guide (Badminton, Squash, Table Tennis) | Students, Staff | 🗓️ Planned | *Coming soon (`docs/bookings/`)* |
 | **04** | Tournament Registration, Draws & Live Scoring | Players, Operators, Spectators | 🗓️ Planned | *Coming soon (`docs/tournaments/`)* |
@@ -94,4 +94,4 @@ flowchart LR
 
 ## Start Here
 
-👉 **Read Module 01:** **[Cue Hub (Snooker Club) — Membership & Online Payment Guide](./docs/memberships/cue-hub-membership-payment-guide.md)** — Complete 8-screenshot visual walkthrough, workflow diagrams, Razorpay integration architecture, receipt verification, and FAQ.
+👉 **Read Module 01:** **[Cue Hub (Snooker Club) - Membership & Online Payment Guide](./docs/memberships/cue-hub-membership-payment-guide.md)**: Complete 8-screenshot visual walkthrough, workflow diagrams, Razorpay integration architecture, receipt verification, and FAQ.
